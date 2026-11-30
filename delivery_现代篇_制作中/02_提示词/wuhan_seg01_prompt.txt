@@ -1,0 +1,24 @@
+================================================================
+方案 A：首尾帧一镜传承版（用于支持【首帧 + 尾帧】的生视频工具，生成 8 秒后裁进 7.06s）
+首帧输入：03_关键帧/wuhan_pixel_classroom.jpg（大陆班教室刻苦学习）
+尾帧输入：03_关键帧/wuhan_pixel_working.jpg（转战硫化机面前动手干活 + 四期产量看板）
+================================================================
+Style: STRICTLY 2D 16-bit retro pixel art animation, crisp dark pixel outlines, flat cel-shaded colors, strictly preserving Wu Han's exact facial likeness (soft oval-round cheeks, tidy pulled-back black hair, thin round metallic wire-rimmed glasses) and outfit (dark brown fleece-collar zip-up vest over oatmeal-beige knit sweater) across every frame. NO sci-fi holograms, NO neon lighting, NO photorealism, NO 3D, NO text overlays.
+
+Scene & Action (8s Classroom-to-Curing-Press Inheritance & Phase IV Output Boost):
+[0-2.6s] Starting from the classroom input frame ("我是吴晗 / 来自大陆班 / 埋头学了三年"): Wu Han diligently writes tire-engineering notes inside the open blue-and-white notebook flanked by tall textbook stacks, glances thoughtfully up at the tire tread diagram on the chalkboard, then closes the notebook firmly and picks it up.
+[2.6-4.5s] The inheritance transition (课堂本领传承 ➔ 转战硫化车间): As Wu Han stands and turns slightly left while holding the notebook, the classroom walls, clock, and chalkboard smoothly dissolve into the realistic gray-green tire vulcanization workshop, the orange Continental factory ID lanyard drapes cleanly around her neck, and her open blue-and-white notebook transfers onto the shop-floor steel desk on the right—bridging three years of classroom knowledge directly onto the factory floor.
+[4.5-8.0s] Settling seamlessly into the curing-press working pose ("硫化的苦我吃过 / 活先干着 四期爬坡有我"): She stands right at the steaming hydraulic tire curing press in three-quarter working pose—pressing the physical green cycle button on the steel control cabinet with her right hand while inspecting a freshly cured black tire with her left ("活先干着"); white curing steam vents softly as the pressure gauges climb, finished black tires roll cleanly onto the workshop carts behind her, and the bars on the right Phase IV monitor step steadily upward along the rising arrow—visually confirming a major boost in Phase IV output as she ends in the exact target working pose.
+
+================================================================
+方案 B：拆两段各自生成版（最稳零变形：教室 4s + 硫化机实干提产 5s，后期剪辑拼接成 7.06s）
+================================================================
+--- B1（前半段约 2.8s：大陆班教室刻苦学习，首帧用 wuhan_pixel_classroom.jpg）---
+Style: STRICTLY 2D 16-bit retro pixel art animation, crisp dark pixel outlines, matching Wu Han's exact likeness, thin round glasses, brown vest, and realistic wooden university classroom from the input reference frame. NO sci-fi, NO photorealism, NO text overlays.
+Scene & Action (4s clip, trimmed to ~2.8s):
+Wu Han is leaning slightly forward, writing fast and neatly inside the open blue-and-white notebook flanked by tall stacks of heavy engineering books ("我是吴晗 / 来自大陆班 / 埋头学了三年"). Her hand flips a page cleanly, she glances up at the tire diagram on the chalkboard with focused determination, then closes the thick notebook and rises smoothly—carrying those three years of study forward.
+
+--- B2（后半段约 4.3s：转战硫化机前实干 + 让四期产量提升，首帧用 wuhan_pixel_working.jpg）---
+Style: STRICTLY 2D 16-bit retro pixel art animation, crisp dark pixel outlines, matching Wu Han's exact likeness, thin round glasses, brown vest with orange ID lanyard, and active curing-press working pose from the input reference frame. NO sci-fi, NO neon, NO photorealism, NO text overlays.
+Scene & Action (5s clip, trimmed to ~4.26s):
+Opening directly in the realistic curing workshop with Wu Han already actively working at the press ("硫化的苦我吃过 / 活先干着"): white steam puffs steadily from the curing hood and the analog pressure gauge ticks up as she presses the green start button with her right hand and rotates/inspects the freshly cured black tire under her left hand. Immediately ("四期爬坡有我"), the background curing press opens cleanly to release more finished tires onto the rolling racks as rows of tires fill up behind her; simultaneously on the right shop-floor monitor, the Phase IV production bars surge upward step-by-step to the top of the arrow—turning green at peak output while Wu Han glances toward the rising production chart with a proud, grounded smile.

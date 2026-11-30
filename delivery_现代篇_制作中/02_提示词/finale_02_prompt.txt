@@ -1,0 +1,8 @@
+Target Slot: 04:09.90 - 04:16.95 (7.05s -> generate 8s)
+Input Keyframe: 03_关键帧/finale_02_dawn_lamps_path.png
+
+Style: STRICTLY 2D 16-bit retro pixel art animation, crisp dark pixel outlines, flat cel-shaded colors, strictly preserving ALL 7 Chinese colleagues seen from behind in exact left-to-right order (Lao Cao in blue tee, Wu Han in brown vest & ponytail, Biwu in black blazer, Allen Ma in center black polo with white trim, Gao Xiaofan with long hair & bear-ear headband in sky-blue polo & jeans, Gary in black blazer, Chuanyong in black tee & cargo pants), plus the golden dawn tire factory avenue, glowing streetlamps, and sky lanterns from the input reference frame. NO text overlays, NO 3D, NO photorealism.
+
+Scene & Action (8 seconds continuous reverse-angle "Walk Together Toward the Lights"):
+[0-3.8s] ("我不是来教你 / 我是来陪你走这一程"): Opening directly from the exact 7-person rear-view frame, the camera tracks smoothly forward behind them as all 7 teammates walk together in steady natural strides down the golden-lit avenue toward the sunrise horizon. Biwu in the black blazer extends a warm arm to lightly pat Allen Ma / Wu Han on the shoulder while teammates glance cheerfully at one another in quiet solidarity.
+[3.8-8.0s] ("你不是一个人 / 前面有我留的灯"): Ahead along both sides of the long factory road, the tall amber streetlamps pulse brighter one after another into the distance lighting up their path, the golden morning sunbeams widen brightly over the hills, and the warm glowing sky lanterns drift gracefully higher into the dawn clouds as the 7 colleagues stride confidently forward side-by-side toward the radiant horizon.

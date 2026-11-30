@@ -1,0 +1,9 @@
+Target Slot: 04:02.03 - 04:09.90 (7.87s -> generate 8s)
+Input Keyframe: 03_关键帧/finale_01_night_converge.png
+
+Style: STRICTLY 2D 16-bit retro pixel art animation, crisp dark pixel outlines, flat cel-shaded colors, strictly preserving ALL 7 Chinese colleagues' exact faces, hair, glasses, and signature outfits in one unified pixel-art layer inside the starry-night Chinese tire factory avenue from the input reference frame (Lao Cao in royal blue tee, Wu Han in brown fleece vest, Biwu in black suit, Allen Ma in black Continental polo with straight wispy bangs & browline glasses, Gao Xiaofan with bear-ear crown headband & sky-blue polo, Gary in black suit & silver round glasses, Chuanyong in black tee). Keep all 7 faces clean and consistent—NO strangers, NO 3D, NO photorealism, NO text overlays.
+
+Scene & Action (8 seconds dynamic "Step Out -> Converge -> Walk Forward Together" choreography):
+[0-3.2s] ("我是过来人 / 一进马牌揣着跟你一样的心"): Opening directly from the exact input reference frame: warm yellow light shines from the open factory doors on both sides under the starry night sky and glowing amber streetlamp. From the left, Lao Cao and Wu Han stride briskly onto the center road; from the right, Gao Xiaofan, Gary, and Chuanyong walk energetically inward while Biwu and Allen Ma greet them warmly with welcoming gestures.
+[3.2-5.5s] ("你熬的夜 你咽的话 / 你没赢的仗 我都有份"): All 7 teammates smoothly converge side-by-side beneath the warm amber sodium streetlamp in the middle of the avenue—exchanging quick encouraging shoulder pats, smiles, and determined nods as a unified team.
+[5.5-8.0s] ("一起往前走" — setting up the walk into the light): Turning naturally together in a confident shoulder-to-shoulder formation, all 7 colleagues stride forward together down the brightly lit factory road as the camera smoothly tracks alongside/behind them—energized, united, and moving forward as one.

@@ -1,0 +1,8 @@
+Target Slot: 04:16.96 - 04:24.51 (7.55s -> generate 8s)
+Input Keyframe (只给这一张首帧即可，不放尾帧): 03_关键帧/finale_02_vid_7.04s_exact.png
+
+Style: STRICTLY 2D 16-bit retro pixel art animation, crisp dark pixel outlines, flat cel-shaded colors, strictly preserving the exact 7 Chinese colleagues from behind, realistic human-to-building proportions, blue tire plant workshops, amber streetlights, golden sunrise, and drifting sky lanterns from the input reference frame. Maintain natural physical scale at all times—do NOT make the people grow giant or change proportions relative to trees and buildings. NO sudden cuts, NO extra props, NO 3D, NO photorealism, NO text overlays.
+
+Scene & Action (8 seconds clean, smooth slow crane-up continuation):
+[0-3.5s] Opening seamlessly from the exact input reference frame with ZERO cut: the 7 teammates keep walking steadily forward together down the sunlit factory road at normal human size, naturally raising an arm or fist in upbeat chorus spirit as they walk toward the golden sunrise.
+[3.5-8.0s] Smoothly and steadily, the camera slowly cranes upward and pulls gently back into a wider elevated view—so the 7 colleagues stay naturally proportioned to the road and trees below (looking slightly smaller in natural perspective) while revealing more of the glowing blue plant rooftops, the long amber-lit road stretching to the golden sun, and the warm sky lanterns drifting peacefully overhead.

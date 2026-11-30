@@ -1,0 +1,8 @@
+Target Slot: 04:24.56 - 04:33.91 (9.35s -> 生成 10 秒；若工具只支持 8 秒就生 8 秒，后期微慢放到 0.85x 完全无感！)
+Input Keyframe (直接用第 3 段第 7.50s 精确末帧，一镜到底无缝继续升空！): 03_关键帧/finale_03_vid_7.50s_exact.png
+
+Style: STRICTLY 2D 16-bit retro pixel art animation, crisp dark pixel outlines, flat cel-shaded colors, strictly preserving the exact elevated perspective, natural small human-to-building scale, blue corrugated tire plant buildings, silver pipelines, amber streetlights, golden sunrise, and glowing drifting sky lanterns from the input reference frame. Maintain natural perspective shrinkage as the camera climbs higher—do NOT stretch or enlarge the people. NO sudden cuts, NO extra props, NO 3D, NO photorealism, NO text overlays.
+
+Scene & Action (8-10 seconds seamless aerial crane-up grand finale):
+[0-4.5s] ("我不是来等待 / 我是与你一起创造可能"): Opening seamlessly from the exact input reference frame with ZERO cut: down on the sunlit plant avenue, the 7 small teammates keep walking steadily forward together with raised arms at natural human proportions relative to the trees and factory buildings, bathed in warm golden sunrise light while amber streetlamps gleam softly along the road.
+[4.5-10.0s] ("你不是一个人 / 未来有我留的灯"): Smoothly continuing the slow upward-and-backward aerial crane climb into the golden morning sky, revealing the wider luminous tire manufacturing complex stretching toward distant green hills and soft city silhouette while dozens of warm amber sky lanterns drift serenely upward into the glowing dawn clouds—holding a calm, uplifting horizon for the song's final fadeout.
